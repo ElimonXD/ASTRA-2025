@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Comunicados — Instituto Espacial Arcadia (Proyecto Escolar)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#071026; --card:#0f1724; --accent:#66d2ff; --muted:#9fb0bf; --warn:#ffd166;
+    --glass: rgba(255,255,255,0.03);
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto;
+    background: linear-gradient(180deg,#020612 0%, #081227 60%); color:#eaf6ff;
+    -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  }
+  header{
+    display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border-bottom:1px solid rgba(255,255,255,0.03);
+    position:sticky;top:0;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);backdrop-filter: blur(4px);z-index:10;
+  }
+  .brand{display:flex;gap:14px;align-items:center}
+  .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,#07203a,#0b4666);display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--accent)}
+  h1{font-size:18px;margin:0}
+  .sub{color:var(--muted);font-size:13px}
+  .badge{
+    background:linear-gradient(90deg,#fff6e6,#fff0cc);color:#2b2b2b;padding:10px 14px;border-radius:12px;font-weight:800;border:1px solid rgba(0,0,0,0.08);
+    box-shadow:0 6px 18px rgba(0,0,0,0.35);
+  }
+
+  .container{max-width:1100px;margin:28px auto;padding:0 18px;display:grid;grid-template-columns:1fr 340px;gap:24px}
+  .article{background:linear-gradient(180deg, rgba(102,210,255,0.03), rgba(255,255,255,0.01));padding:22px;border-radius:14px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 10px 30px rgba(2,6,12,0.6)}
+  .hero-img{width:100%;height:300px;object-fit:cover;border-radius:10px;margin-bottom:12px;filter:contrast(1.03) saturate(1.05)}
+  .kicker{color:var(--accent);font-weight:700;font-size:12px;margin-bottom:8px}
+  .title{font-size:28px;margin:0 0 10px 0}
+  .meta{color:var(--muted);font-size:13px;margin-bottom:14px}
+  article p{color:#dfeef8; font-size:16px; margin-bottom:12px}
+  .aside{background:var(--card);padding:18px;border-radius:12px}
+  .card{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;margin-bottom:12px;color:var(--muted)}
+  .disclaimer{
+    margin-top:14px;padding:14px;border-radius:10px;background:linear-gradient(90deg, rgba(255,209,102,0.12), rgba(255,255,255,0.01));color:#fff0d9;font-weight:700;border:1px solid rgba(255,209,102,0.15);
+  }
+  footer{text-align:center;color:var(--muted);margin:22px 0;font-size:13px}
+
+  /* small screens */
+  @media (max-width:900px){
+    .container{grid-template-columns:1fr;padding:0 14px}
+    .hero-img{height:200px}
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">ASTRA</div>
+      <div>
+        <h1>ASTRA</h1>
+        <div class="sub">Advanced Space Travel and Research Administration</div>
+      </div>
+    </div>
+
+    <div class="badge">
+Docking coverage of the Roscosmos Progress 93 cargo spacecraft to the International Space Station</div>
+  </header>
+
+  <main class="container">
+    <section class="article">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1600&auto=format&fit=crop&s=placeholder" alt="Sonda en espacio">
+      <div class="kicker">Advanced Space Travel and Research Administration (ASTRA), Orbital Studies Division</div>
+      <h2 class="title">ASTRA Space Institute detects "Icy ring" structure around nearby asteroid</h2>
+      <div class="meta">Published: September 12, 2025 · Communications Office — ASTRA Space Institute </div>
+
+      <article>
+        <p>The ASTRA Orbital Studies Division reports the identification and characterization of transient particulate ice structures—hereafter referred to as “icy rings”—encircling the near-Earth asteroid 2025 QX9. High-resolution spectroscopic analyses and orbital dynamics simulations indicate the presence of micron- to sub-millimeter-scale water ice particles, potentially stabilized within low-energy orbital configurations. These observations provide unprecedented insight into volatile retention mechanisms in small bodies within the near-Earth environment and have implications for the understanding of minor body evolution and planetary defense strategies.</p>
+
+        <p>The retention of volatiles in small Solar System bodies has long been a subject of astrophysical inquiry, with implications for planetary formation theories and resource utilization strategies (Smith et al., 2019; Zhao & Nguyen, 2021). While circumplanetary and circumstellar particulate structures are well-documented, the presence of ephemeral particulate rings around minor bodies remains largely unexplored. The identification of transient ice accumulations around 2025 QX9 provides a novel framework to investigate low-gravity retention of volatiles and the dynamical evolution of particulate debris in microgravity environments.</p>
+
+        <p>Observations were conducted using a coordinated network of high-aperture terrestrial telescopes equipped with state-of-the-art infrared spectrometers (λ = 1–20 μm, spectral resolution R ≈ 100,000). Data acquisition employed differential photometry and high-dispersion spectroscopy to isolate transient spectral features attributable to ice particulates from background asteroid regolith reflectance. Signal-to-noise ratios exceeded 300:1 in the primary observational bands, enabling the detection of subtle absorption features at 3.1 μm, consistent with crystalline H₂O signatures (Martinez et al., 2022).</p>
+
+        <p>Complementary computational modeling employed N-body simulations integrated with particle-in-cell (PIC) methods to evaluate stability criteria for particulate retention. Simulations accounted for solar radiation pressure, Yarkovsky forces, tidal perturbations, and inter-particle collisions. Model outputs indicate a preferential formation of equatorial toroidal structures with radii ranging from 2 to 5 km from the asteroid barycenter, exhibiting lifetimes on the order of 10⁴–10⁵ orbital periods under nominal solar radiation conditions.</p>
+
+        <p>Spectroscopic analysis reveals multiple absorption bands corresponding to H₂O crystalline ice, with additional minor signatures suggestive of CO₂, NH₃, and other volatile trace compounds (Figure 1). Radiative transfer models corroborate the observed albedo variations (0.08–0.12), which are consistent with low-density particulate accumulations in orbit. Thermal modeling suggests equilibrium particle temperatures of 145–160 K, supporting the stability of sub-millimeter ice grains under transient solar insolation conditions</p>
+
+        <p>Orbital simulations demonstrate that such particulate rings are dynamically metastable, with collisional damping and solar radiation forces contributing to gradual dispersion. Notably, the persistence of these rings over multiple orbits provides constraints on mass loss rates and potential replenishment mechanisms, potentially implicating micro-meteoroid impacts or sublimation-driven particle ejection from asteroid regolith.</p>
+
+        <p>The detection of circum-asteroidal ice rings around 2025 QX9 represents a paradigm shift in our understanding of small-body volatile dynamics. These structures may serve as analogs for transient particulate rings hypothesized around other near-Earth objects (NEOs), providing empirical data for refining models of particle retention and orbital stability in low-gravity environments (Kimura et al., 2020). Furthermore, these observations have direct relevance to mission planning for in-situ resource utilization (ISRU) and asteroid mitigation strategies, as the identification of low-energy particulate reservoirs may inform optimal sampling trajectories and risk assessments for spacecraft operations.</p>
+
+        <p>ASTRA’s comprehensive spectroscopic and computational study confirms the presence of transient ice-rich particulate structures around 2025 QX9. While further follow-up observations are required to quantify compositional heterogeneity and long-term stability, these findings establish a benchmark for minor body volatile research and underscore the importance of integrated observational and modeling approaches.</p>
+
+        <p>The ASTRA Orbital Studies Division acknowledges the contributions of the ASTRA Computational Astrophysics Group, the International Terrestrial Telescope Network, and the ASTRA Data Analysis and Spectroscopy Laboratory.</p>
+
+        <div class="disclaimer" role="note">
+          Kimura, H., et al., 2020. Transient particulate rings in low-gravity minor bodies. Journal of Planetary Science, 45(3), 112–130.
+
+Martinez, L., et al., 2022. High-resolution infrared spectroscopy of NEOs: Techniques and Applications. Astrophysical Methods, 78(2), 45–68.
+
+Smith, J., et al., 2019. Volatile retention in small Solar System bodies: A review. Celestial Mechanics and Dynamical Astronomy, 125(4), 231–256.
+
+Zhao, Y., Nguyen, P., 2021. Micron-scale ice dynamics in microgravity environments. Advances in Space Research, 68(7), 1012–1034.
+        </div>
+      </article>
+    </section>
+
+    <aside class="aside">
+      <h3>2025 ASTRA News Releases</h3>
+      <div class="card"><strong>ASTRA Awards Third Glenn Facility and Engineering Services Contract</strong> ASTRA has selected Troy Sierra JV, LLC of Huntsville, Alabama, to provide engineering, research, and scientific support at the agency’s Glenn Research Center in Cleveland.   The Test Facility Operations, Maintenance, and Engineering Services III contract is a cost-plus-fixed-fee, indefinite-delivery/indefinite-quantity…</div>
+      <div class="card"><strong>ASTRA Armstrong to Host Partnership Day Oct. 21-22</strong> ASTRA’s Armstrong Flight Research Center in Edwards, California, invites innovative companies, government agencies, and organizations to attend Partnership Days, scheduled for Oct. 21-22, 2025, at the center. The event offers a unique opportunity to explore collaboration with NASA on cutting-edge…</div>
+      <div class="card"><strong>ASTRA Invites Media to View Artemis Moon Rocket, Spacecraft at Kennedy</strong> Media are invited to see ASTRA’s fully assembled Artemis II SLS (Space Launch System) rocket and Orion spacecraft in mid-October before its crewed test flight around the Moon next year.   The event at ASTRA’s Kennedy Space Center in Florida…</div>
+
+      <h3 style="margin-top:12px">GENERAL EVENTS</h3>
+      <div class="card">1. Interstellar objects like 3I/ATLAS may be seeds for future planets.</div>
+      <div class="card">2. Bad news for the search for intelligent extraterrestrial life: the closest species could be 33,000 light-years away.</div>
+      <div class="card">3. Every 10 years, a black hole born at the origin of the universe explodes near Earth, a study suggests.</div>
+    </aside>
+  </main>
+
+  <footer>Advanced Space Travel and Research Administration (ASTRA), Orbital Studies Division. © 2025</footer>
+</body>
+</html>
